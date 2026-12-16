@@ -31,6 +31,7 @@ Multi-node platforms that run network tests from servers around the world. Usefu
 - [Ping.eu](https://ping.eu) - Long-running European ping/traceroute service.
 - [CA App Synthetic Monitor](https://asm.ca.com/en/checkit.php) - Free public website checker from CA Technologies.
 - [GTmetrix](https://gtmetrix.com) - Website performance with waterfall analysis.
+- [NetworkTests](https://networktests.com) - Free browser-based packet loss, latency and jitter test over UDP/WebRTC, plus MTR, DNS and VPN/DNS-leak diagnostics. No signup.
 - [DNSChecker](https://dnschecker.org) - Global DNS propagation checker.
 
 ## Ping & ICMP
