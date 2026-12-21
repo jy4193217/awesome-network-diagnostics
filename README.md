@@ -95,6 +95,7 @@ Identifying whether an IP is residential, datacenter, proxy, VPN, or Tor exit â€
 
 - [curl](https://curl.se/) - The internet's universal HTTP client.
 - [httpie](https://httpie.io/) - Friendlier curl with JSON-aware output.
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Finds free proxies from public feeds and verifies which can reach the HTTP services you choose.
 - [WebPageTest](https://www.webpagetest.org/) - In-depth waterfall analysis.
 - [Lighthouse](https://github.com/GoogleChrome/lighthouse) - Google's automated auditing tool.
 
